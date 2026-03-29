@@ -1,0 +1,109 @@
+{
+  "quizId": "qualidade-em-projetos",
+  "title": "Qualidade em Projetos",
+  "description": "Quiz sobre gestão da qualidade, ferramentas, PDCA e filosofia Kaizen.",
+  "disciplina": "Gestão de Projetos",
+  "createdAt": "2026-03-29T00:00:00.000Z",
+  "questions": [
+    {
+      "question": "O que significa qualidade segundo o PMI?",
+      "options": [
+        "Redução de custos do projeto",
+        "A totalidade das características que satisfazem necessidades",
+        "Apenas entregar rápido",
+        "Eliminar todos os erros"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é o foco principal da gestão da qualidade?",
+      "options": [
+        "Reduzir o número de funcionários",
+        "Aumentar o lucro apenas",
+        "Atender ou superar as expectativas dos clientes",
+        "Eliminar processos internos"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que acontece quando a qualidade de um serviço melhora?",
+      "options": [
+        "Os custos aumentam sempre",
+        "Os retrabalhos e erros tendem a diminuir",
+        "Os clientes deixam de consumir",
+        "O projeto fica mais lento"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que são ferramentas da qualidade?",
+      "options": [
+        "Softwares financeiros",
+        "Técnicas para medir, analisar e melhorar processos",
+        "Ferramentas de marketing",
+        "Planilhas de custo"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual das opções abaixo é uma ferramenta da qualidade?",
+      "options": [
+        "Scrum",
+        "Kanban",
+        "PDCA",
+        "Git"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que significa o ciclo PDCA?",
+      "options": [
+        "Planejar, Desenvolver, Controlar, Agir",
+        "Planejar, Executar, Verificar e Agir",
+        "Produzir, Distribuir, Controlar, Ajustar",
+        "Planejar, Documentar, Corrigir, Avaliar"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é o objetivo do ciclo PDCA?",
+      "options": [
+        "Finalizar o projeto rapidamente",
+        "Controlar apenas custos",
+        "Promover melhoria contínua dos processos",
+        "Eliminar planejamento"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que significa Kaizen?",
+      "options": [
+        "Controle de qualidade rígido",
+        "Melhoria contínua",
+        "Redução de custos imediata",
+        "Automação de processos"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é a principal característica do Kaizen?",
+      "options": [
+        "Mudanças rápidas e radicais",
+        "Melhorias contínuas e graduais",
+        "Foco apenas na tecnologia",
+        "Eliminação de pessoas no processo"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é a importância da qualidade para as organizações?",
+      "options": [
+        "Aumentar retrabalho",
+        "Reduzir a satisfação do cliente",
+        "Gerar vantagem competitiva e satisfação do cliente",
+        "Eliminar planejamento estratégico"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

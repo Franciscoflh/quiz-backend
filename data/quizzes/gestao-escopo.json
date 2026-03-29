@@ -1,0 +1,109 @@
+{
+  "quizId": "gestao-escopo",
+  "title": "Gestão de Escopo",
+  "description": "Quiz sobre definição, planejamento e controle do escopo em projetos.",
+  "disciplina": "Gestão de Projetos",
+  "createdAt": "2026-03-29T00:00:00.000Z",
+  "questions": [
+    {
+      "question": "O que é o escopo de um projeto?",
+      "options": [
+        "O custo total do projeto",
+        "O conjunto de atividades e entregas que devem ser realizadas",
+        "A equipe envolvida no projeto",
+        "O tempo de duração do projeto"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é o principal objetivo do planejamento do escopo?",
+      "options": [
+        "Definir o orçamento do projeto",
+        "Determinar quem participa do projeto",
+        "Estabelecer o que será feito e como será feito",
+        "Controlar o tempo de execução"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Por que o escopo é importante em um projeto?",
+      "options": [
+        "Porque define apenas os custos",
+        "Porque evita mudanças no projeto",
+        "Porque orienta as entregas e evita retrabalho",
+        "Porque substitui o cronograma"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que pode acontecer quando o escopo não é bem definido?",
+      "options": [
+        "O projeto se torna mais rápido",
+        "O projeto não precisa de planejamento",
+        "Ocorrem retrabalhos e mudanças constantes",
+        "Os custos diminuem automaticamente"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que é a Estrutura Analítica do Projeto (EAP)?",
+      "options": [
+        "Um documento financeiro",
+        "Uma lista de stakeholders",
+        "Uma decomposição do projeto em partes menores",
+        "Um cronograma detalhado"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Qual é a função da EAP no gerenciamento de escopo?",
+      "options": [
+        "Controlar o orçamento",
+        "Organizar e detalhar as entregas do projeto",
+        "Definir os custos do projeto",
+        "Substituir o planejamento"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que é a Declaração de Escopo?",
+      "options": [
+        "Um documento informal",
+        "Um documento que detalha todas as entregas e atividades do projeto",
+        "Um relatório financeiro",
+        "Um cronograma de execução"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Quando a Declaração de Escopo é elaborada?",
+      "options": [
+        "No encerramento do projeto",
+        "Durante a execução",
+        "Ao final da fase de iniciação",
+        "Após a entrega final"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que é verificação do escopo?",
+      "options": [
+        "A validação das entregas do projeto com os stakeholders",
+        "A criação do cronograma",
+        "A definição do orçamento",
+        "O encerramento do projeto"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "question": "O que significa controle do escopo?",
+      "options": [
+        "Aumentar o escopo do projeto",
+        "Ignorar mudanças no projeto",
+        "Monitorar e gerenciar mudanças no escopo",
+        "Finalizar o projeto rapidamente"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

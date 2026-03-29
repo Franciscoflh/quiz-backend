@@ -1,0 +1,23 @@
+{
+  "name": "quiz-interativo-backend",
+  "version": "1.0.0",
+  "description": "Backend do Quiz de Gestão de Projetos",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "import:quiz": "node scripts/import-quiz.js",
+    "seed:gestao-projetos": "node scripts/import-quiz.js data/quizzes/fundamentos-gestao-projetos.json"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "firebase": "^12.11.0",
+    "firebase-admin": "^13.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

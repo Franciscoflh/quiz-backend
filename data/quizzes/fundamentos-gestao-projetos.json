@@ -1,0 +1,109 @@
+{
+  "quizId": "fundamentos-gestao-projetos",
+  "title": "Fundamentos da Gestão de Projetos",
+  "description": "Quiz sobre conceitos introdutórios de gerenciamento de projetos, PMBOK e ciclo de vida.",
+  "disciplina": "Gestão de Projetos",
+  "createdAt": "2026-03-29T00:00:00.000Z",
+  "questions": [
+    {
+      "question": "O que caracteriza um projeto segundo os fundamentos de gestão de projetos?",
+      "options": [
+        "Uma atividade contínua e repetitiva",
+        "Um esforço temporário com início e fim definidos",
+        "Um processo sem objetivos claros",
+        "Uma rotina operacional da empresa"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é o principal objetivo do gerenciamento de projetos?",
+      "options": [
+        "Aumentar o número de funcionários",
+        "Garantir que o projeto atinja seus objetivos dentro de prazo, custo e qualidade",
+        "Executar tarefas sem planejamento",
+        "Eliminar a necessidade de controle"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é o papel principal do gerente de projetos?",
+      "options": [
+        "Executar todas as tarefas sozinho",
+        "Controlar apenas o orçamento",
+        "Planejar, executar e monitorar o projeto",
+        "Apenas observar o andamento do projeto"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Qual é um dos objetivos do guia PMBOK?",
+      "options": [
+        "Substituir todos os métodos de gestão existentes",
+        "Padronizar práticas de gerenciamento de projetos",
+        "Eliminar a necessidade de planejamento",
+        "Criar regras fixas obrigatórias"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é a principal diferença entre projeto e operação?",
+      "options": [
+        "Projetos são contínuos e operações são temporárias",
+        "Projetos são temporários e operações são contínuas",
+        "Ambos são temporários",
+        "Não há diferença entre eles"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que são stakeholders em um projeto?",
+      "options": [
+        "Apenas os clientes do projeto",
+        "Somente os gerentes",
+        "Todas as partes interessadas que podem influenciar ou ser impactadas pelo projeto",
+        "Apenas a equipe técnica"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "O que define o ciclo de vida de um projeto?",
+      "options": [
+        "As atividades operacionais da empresa",
+        "As fases pelas quais o projeto passa do início ao fim",
+        "A duração da empresa",
+        "A quantidade de funcionários"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é a relação entre projetos, programas e portfólios?",
+      "options": [
+        "Projetos não possuem relação com programas",
+        "Programas agrupam projetos relacionados e portfólios agrupam programas e projetos",
+        "Portfólios são menores que projetos",
+        "Programas são independentes de projetos"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que é o Termo de Abertura do Projeto (Project Charter)?",
+      "options": [
+        "Um documento informal sem validade",
+        "Um documento que encerra o projeto",
+        "Um documento formal que autoriza e define a existência do projeto",
+        "Um relatório financeiro do projeto"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Qual é a função principal do Termo de Abertura do Projeto?",
+      "options": [
+        "Detalhar todas as tarefas do projeto",
+        "Autorizar formalmente o início do projeto",
+        "Executar o projeto automaticamente",
+        "Substituir o planejamento"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

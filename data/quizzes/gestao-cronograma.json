@@ -1,0 +1,109 @@
+{
+  "quizId": "gestao-cronograma-custos",
+  "title": "Gestão do Cronograma e Custos",
+  "description": "Quiz sobre controle do tempo, planejamento de atividades, cronograma e gestão de custos em projetos.",
+  "disciplina": "Gestão de Projetos",
+  "createdAt": "2026-03-29T00:00:00.000Z",
+  "questions": [
+    {
+      "question": "Qual é o principal objetivo do controle do tempo em projetos?",
+      "options": [
+        "Aumentar o número de tarefas",
+        "Garantir que o projeto seja concluído dentro do prazo",
+        "Eliminar o planejamento",
+        "Reduzir a equipe"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que representa a definição das atividades em um projeto?",
+      "options": [
+        "A criação do orçamento",
+        "A identificação das tarefas necessárias para entregar o projeto",
+        "A contratação da equipe",
+        "A execução do projeto"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que é o sequenciamento de atividades?",
+      "options": [
+        "A execução das tarefas",
+        "A organização das atividades na ordem correta",
+        "A exclusão de tarefas",
+        "A definição de custos"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Para que serve a estimativa de recursos das atividades?",
+      "options": [
+        "Definir apenas o tempo do projeto",
+        "Determinar os recursos necessários para cada atividade",
+        "Eliminar custos",
+        "Aumentar a complexidade do projeto"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que é a estimativa de duração das atividades?",
+      "options": [
+        "Tempo necessário para concluir cada atividade",
+        "Quantidade de dinheiro do projeto",
+        "Número de pessoas no projeto",
+        "Quantidade de tarefas"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "question": "O que é o cronograma do projeto?",
+      "options": [
+        "Um documento financeiro",
+        "Uma lista de clientes",
+        "Um planejamento das atividades ao longo do tempo",
+        "Um relatório final"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "question": "Qual é o objetivo do controle do cronograma?",
+      "options": [
+        "Ignorar atrasos",
+        "Monitorar e ajustar o andamento do projeto",
+        "Eliminar atividades",
+        "Aumentar custos"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que é análise financeira do projeto?",
+      "options": [
+        "Avaliar apenas o prazo",
+        "Avaliar viabilidade econômica e custos do projeto",
+        "Executar tarefas",
+        "Organizar a equipe"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "O que envolve a estimativa de custos?",
+      "options": [
+        "Definir apenas o tempo",
+        "Calcular os custos necessários para realizar o projeto",
+        "Eliminar recursos",
+        "Executar o projeto"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Qual é a função do controle de custos?",
+      "options": [
+        "Ignorar gastos",
+        "Monitorar e controlar os gastos do projeto",
+        "Aumentar despesas",
+        "Eliminar planejamento"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
